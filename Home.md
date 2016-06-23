@@ -6,5 +6,5 @@ Our first release has been reviled on today (23-jun-2016) , We exiting to share 
 
 ### Release Notes : 
 
-## > Rest related service added.
-## > GET/POST/DELETE added.
+# > Rest related service added.
+# > GET/POST/DELETE added.
